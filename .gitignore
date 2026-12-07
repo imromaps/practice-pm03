@@ -1,0 +1,4 @@
+*.tmp 
+*.log 
+secrets.txt 
+.DS_Store 
